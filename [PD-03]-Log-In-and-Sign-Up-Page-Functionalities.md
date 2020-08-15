@@ -5,18 +5,16 @@ Log In & Sign Up page functionalities and descriptions are given here.
 * Log In Button
 # Functionalities of Sign-Up Page
 ## `Attribute fields of Sign Up page`:
-* First Name (Required)
-* Middle Name (Optional)
-* Last Name (Required)
+* USER type (Required) --- Artist, Member, Gallery... etc.
+* Name (Required) --- will depend on user type
 * Email ID (Required)
 * Phone Number (Required)
-* Gender (Required)
-* DOB (Optional)
+* Gender (Required) --- will depend on user type
+* DOB (Optional) --- will depend on user type
 * Address (Optional)
 * Country (Optional)
 * State (Optional)
 * PIN code (Optional)
-* Artist/ Viewer Selector (Required)
 * Password (Required)
 * Re-enter Password (Required)
 * Submit Button
