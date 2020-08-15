@@ -9,6 +9,8 @@
 6. Chat[Later development phase] (Corresponding icons)  --- with on click pop-up features
 7. Login/Signup OR Profile Icon --- with on click pop-up features
 
+## `Ordered in a Left to Right manner`
+
 ## Issue & wiki Link for this UX Development:
 * `ISSUE:` [[UX-02] UX Design for Navbar]()
 * `WIKI :` [[UX-02] UX Design for Navbar]()
