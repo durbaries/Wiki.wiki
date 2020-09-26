@@ -2,7 +2,9 @@
 Log In & Sign Up page functionalities and descriptions are given here.
 # Functionalities of Log-In Page
 * Email ID and Password will be required for logging in.
+* Forgot Password
 * Log In Button
+
 # Functionalities of Sign-Up Page
 ## `Attribute fields of Sign Up page`:
 * USER type (Required) --- Artist, Member, Gallery... etc.
