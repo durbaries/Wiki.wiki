@@ -19,4 +19,4 @@ Log In & Sign Up page functionalities and descriptions are given here.
 * Gender (Required) --- will depend on user type
 * Submit Button
 
-* Social Sign Up(Facebook and Google)
+* Social Sign Up (Facebook and Google)
