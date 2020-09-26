@@ -8,7 +8,7 @@ Log In & Sign Up page functionalities and descriptions are given here.
 # Functionalities of Sign-Up Page
 ## `Attribute fields of Sign Up page`:
 * USER type (Required) --- Artist, Member, Gallery... etc.
-* Name (Required) --- will depend on user type
+* User Name (Required) --- will depend on user type
 * Email ID (Required)
 * Phone Number (Required)
 * Gender (Required) --- will depend on user type
@@ -20,6 +20,8 @@ Log In & Sign Up page functionalities and descriptions are given here.
 * Password (Required)
 * Re-enter Password (Required)
 * Submit Button
+
+# Social Login
 
 # NOTE
 ### Only Required fields are mandatory and need to be marked by a `STAR` to denote it.
